@@ -1,1 +1,1 @@
-Welcome to the skift wiki!
+Welcome to the skiftOS wiki!
